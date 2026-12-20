@@ -1,0 +1,17 @@
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+weft_sdk.workspace = true
+base_api.workspace = true
+png.workspace = true
+
+[package]
+name = "testkit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+# Development tool: left out of `weft dist`.
+[package.metadata.weft]
+dist = false

@@ -1,0 +1,12 @@
+[package]
+name = "base"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+weft_sdk.workspace = true
+base_api.workspace = true
